@@ -7,11 +7,11 @@
 
 **2.视频翻译使用介绍**
 
-**[翻译视频文字-使用介绍](https://jollytoday.feishu.cn/docx/SlAkdk90eog6KwxudULcI0AXnse)**
+**2.1[翻译视频文字-使用介绍](https://jollytoday.feishu.cn/docx/SlAkdk90eog6KwxudULcI0AXnse)**
 
 * 本教程介绍了如何翻译视频内的文字/字幕/文案？
   
-**[翻译视频语音-使用介绍](https://jollytoday.feishu.cn/docx/OHuidUDLKonlnHxb5FNc5RWlnTg)**
+**2.2[翻译视频语音-使用介绍](https://jollytoday.feishu.cn/docx/OHuidUDLKonlnHxb5FNc5RWlnTg)**
 
 * 本教程介绍了如何翻译视频内的语音解说？
 
