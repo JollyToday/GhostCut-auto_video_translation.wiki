@@ -1,6 +1,13 @@
 ## 鬼手剪辑GhostCut使用教程
 
 
+> 登录飞书文档，点击右上角“...”可以使用translate into将此类教程后翻译成英文、泰文、越南文等语言以方便阅读。
+> Login to Feishu document and click "..." in the upper right corner. You can use "Translate into "to translate these articles into English, Thai, Vietnamese and other languages for easy reading.
+
+***
+
+
+
 **1.[自动去文字/去水印/视频擦除-使用介绍](https://jollytoday.feishu.cn/docx/OKPVdDPzkogpCmxCFD2c4GBMnLd)**
 
 * 本教程介绍了两种视频擦除的方法和区别，针对于不同的视频选择不同处理方法的建议，针对于漏擦、误擦等处理办法给了建议和方法
