@@ -29,4 +29,4 @@
 
 * 本教程介绍了无水印下载、图片擦除、文字提取、文字转语音以及智能匹配音乐等多款剪辑工具的使用方法
 
-6.[视频模版/一键多风格-使用介绍](https://cts5g7cggi.feishu.cn/docx/Z3qtdajvzo4aX9xcQCHcNQPdnLh) 
+**6.[视频模版/一键多风格-使用介绍](https://cts5g7cggi.feishu.cn/docx/Z3qtdajvzo4aX9xcQCHcNQPdnLh)**
