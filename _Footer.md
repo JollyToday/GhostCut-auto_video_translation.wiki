@@ -2,6 +2,7 @@
 
 
 > 登录飞书文档，点击右上角“...”可以使用translate into将此类教程后翻译成英文、泰文、越南文等语言以方便阅读。
+
 > Login to Feishu document and click "..." in the upper right corner. You can use "Translate into "to translate these articles into English, Thai, Vietnamese and other languages for easy reading.
 
 ***
