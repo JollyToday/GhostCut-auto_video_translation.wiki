@@ -17,7 +17,7 @@
 
 鬼手剪辑提供了两款视频翻译类的产品，分别是通过原视频的语音和原视频的文字进行翻译的。
 
-**3.[自动视频去重使用介绍](https://cts5g7cggi.feishu.cn/docx/AdsCdDz4EoPU8IxVvQEcm6Opngh)**
+**3.[自动视频去重-使用介绍](https://cts5g7cggi.feishu.cn/docx/AdsCdDz4EoPU8IxVvQEcm6Opngh)**
 
 * 本教程介绍了为什么要做去重、各种去重方法的区别，能不能过dou+以及如何选择去重方式等
 
