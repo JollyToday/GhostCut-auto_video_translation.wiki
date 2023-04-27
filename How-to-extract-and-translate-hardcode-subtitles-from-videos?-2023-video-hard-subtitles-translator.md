@@ -35,11 +35,6 @@ The following is the actual effect of the GhostCut automatic translator for hard
 
 <img src="https://github.com/JollyToday/GhostCut-auto_video_translation/blob/main/video%20text%20translation-20.GIF?raw=true" width="480"> 
 
-<video id="video" controls="" preload="none">
-    <source id="mp4" src="//gc100.cdn.izhaoli.cn/ve_work/a0b03034fcbd457c/477319423/477319423__work__export_0.mp4" type="video/mp4">
-</video>
-
-
 &#x200B;
 
 GhostCut translates the "subtitles" in the original video through OCR recognition and generates translated text. It  uses AI video inpainting to remove the original subtitles in the video, and then reposts the translated subtitles to the original subtitle position, while trying to retain the size, color, and layout of the original subtitles. Compared with using multiple editing and translation software, GhostCut's video translation features are fully automated and retain the original video subtitle format with one click.
