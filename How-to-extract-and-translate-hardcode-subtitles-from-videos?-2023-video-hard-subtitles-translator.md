@@ -36,7 +36,7 @@ The following is the actual effect of the GhostCut automatic translator for hard
 <img src="https://github.com/JollyToday/GhostCut-auto_video_translation/blob/main/video%20text%20translation-20.GIF?raw=true" width="480"> 
 
 <video id="video" controls="" preload="none">
-    <source id="mp4" src="/github.com/JollyToday/GhostCut-auto_video_translation/raw/main/Video%20Translation%20and%20Dubbing-eng.mp4" type="video/mp4">
+    <source id="mp4" src="//gc100.cdn.izhaoli.cn/ve_work/a0b03034fcbd457c/477319423/477319423__work__export_0.mp4" type="video/mp4">
 </video>
 
 
