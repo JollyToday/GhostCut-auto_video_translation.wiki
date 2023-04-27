@@ -31,7 +31,9 @@ The entire technical process can be automated, where OCR and ChatGPT API are uti
 
 # 3. Translation effect of hardcode subtitles in videos
 
-The following is the actual effect of the GhostCut automatic translation software for video editing.
+The following is the actual effect of the GhostCut automatic translator for hardcode subtitles .
+
+<img src="https://github.com/JollyToday/GhostCut-auto_video_translation/blob/main/video%20text%20translation-20.GIF?raw=true" width="480"> 
 
 &#x200B;
 
