@@ -34,6 +34,7 @@ The entire technical process can be automated, where OCR and ChatGPT API are uti
 The following is the actual effect of the GhostCut automatic translator for hardcode subtitles .
 
 <img src="https://github.com/JollyToday/GhostCut-auto_video_translation/blob/main/video%20text%20translation-20.GIF?raw=true" width="480"> 
+<video src="https://github.com/JollyToday/GhostCut-auto_video_translation/raw/main/Video%20Translation%20and%20Dubbing-eng.mp4 " width="480"> 
 
 &#x200B;
 
