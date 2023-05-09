@@ -5,6 +5,7 @@
 
 > Login to Feishu document and click "..." in the upper right corner. You can use "Translate into "to translate these articles into English, Thai, Vietnamese and other languages for easy reading.
 
+>  * [GhostCut User Guides](https://ghostcut.notion.site/5df83fa6726747b39bd4272a052c1bc1?v=7afb54a3dc70455a949d3945bb0c4221 "GhostCut User Guides")
 ***
 
 
