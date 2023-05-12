@@ -1,7 +1,7 @@
 # [GhostCut User Guides](https://ghostcut.notion.site/5df83fa6726747b39bd4272a052c1bc1?v=7afb54a3dc70455a949d3945bb0c4221 "GhostCut User Guides")
 
-<aside> 📌 GhostCut is a new AI video editing tool launched in 2022 by [JollyToday](https://www.notion.so/About-JollyToday-dfbf038af1864ab9ae5eb150837bf580), which has already served hundreds of thousands of users and received high praise from them. It is very simple, easy to use, and affordable.
-</aside>
+📌 GhostCut is a new AI video editing tool launched in 2022 by 
+[JollyToday](https://www.notion.so/About-JollyToday-dfbf038af1864ab9ae5eb150837bf580) ,which has already served hundreds of thousands of usersm, and received high praise from them. It is very simple, easy to use, and affordable.
 
 ## Auto Video Translation Tutorial
 
