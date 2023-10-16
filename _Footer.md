@@ -27,6 +27,11 @@
 
 [More Text Removal and Inpainting questions](https://www.notion.so/More-Text-Removal-and-Inpainting-questions-be9694d304234626979cad4c93df8fa1)
 
+## AI Image Tools
+[Auto remove any text in images](https://ghostcut.medium.com/automatically-recognize-and-erase-text-in-images-support-api-free-trial-377e9c6f17e8)
+
+[AI image translation tools](https://medium.com/@ghostcut/an-free-ai-translator-tool-that-translate-image-text-better-in-2023-cbb3cb8bc6ab)
+
 ## More GhostCut AI Tools
 
 [Auto Video Deduplication-Guides](https://www.notion.so/Auto-Video-Deduplication-Guides-20b2068993a1483684f2b16ad73d90d9)
